@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="https://cdn.glitch.global/f1bfe861-71d3-403e-bfd8-7eff1213786d/album_cover_20.ico?v=1655354587962" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Nobody new</title>
+
+    <!-- meta tags for social sharing -->
+    <link rel="canonical" href="https://maia-suggest-2022.glitch.me">
+    <meta name="description" content="York's entry to the 2022 AI Song Contest">
+    <meta property="og:title" content="Nobody new">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://maia-suggest-2022.glitch.me">
+    <meta property="og:description" content="York's entry to the 2022 AI Song Contest">
+    <meta property="og:image" content="https://cdn.glitch.global/f1bfe861-71d3-403e-bfd8-7eff1213786d/album_cover_500.png?v=1655348989587">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="stylesheet" href="./style.css"/>
+
+    <script src="./lib/uuidv4.min.js"></script>
+    <script src="./lib/p5.js"></script>
+    <script src="./lib/Tone.min.js"></script>
+    <script src="./lib/Tone_MIDI_2.0.28.js"></script>
+    <script src="./lib/maia-util.js"></script>
+    <script src="./audio_blobs_2d.js" defer></script>
+    <script src="./client.js" defer></script>
+
+  </head>
+  <body>
+
+    <div class="wrapper">
+      <div class="content" role="main">
+
+        <div class="illo-container">
+          <img src="https://cdn.glitch.global/f1bfe861-71d3-403e-bfd8-7eff1213786d/album_cover_500.png?v=1655348989587" class="illustration" alt="Nobody new logo"/>
+        </div>
+        <!-- <h1 class="title">Circus</h1> -->
+
+        <div class="color-form">
+          <p class="big">
+            &ldquo;Nobody new&rdquo; is a release from human-AI band G-Zone feat. Rebel Algorithms.
+          </p>
+
+          <p>
+            The song is one of fifteen finalists in the 2022
+            <a href="https://www.aisongcontest.com/" target="_blank">AI Song Contest</a>,
+            selected from an initial collection of 46 entries.
+            The contest page for the song is
+            <a href="https://www.aisongcontest.com/participants-2022/g-zone-feat-rebel-algorithms" target="_blank">here</a>.
+            <!-- It placed nth out of 46 entries on the public vote. -->
+          </p>
+
+          <p>
+            You are welcome to listen to the song on your platform of choice:
+          </p>
+
+          <ul>
+            <li>
+              <a href="https://www.youtube.com/watch?v=PwBpW6LYue8" target="_blank">YouTube</a>
+            </li>
+            <li>
+              <a href="https://open.spotify.com/track/5VbOanOyd53R6v1zLkCjZK?si=7a067da510694dd9" target="_blank">Spotify</a>
+            </li>
+            <li>
+              <a href="https://music.apple.com/us/album/nobody-new-feat-rebel-algorithms-single/1630249249" target="_blank">Apple Music</a>
+            </li>
+            <li>
+              <a href="https://music.youtube.com/watch?v=UpMREhe3mCI&feature=share" target="_blank">YouTube Music</a>
+            </li>
+            <!-- <li>
+              <a href="https://www.youtube.com/watch?v=oFnveL70bwI" target="_blank">One-shot music video for the contest live show</a>
+            </li>
+            <li>
+              <a href="https://soundcloud.com/jemilyrime/the-elephants-and-the-circus/s-R2fo9EO5Am7" target="_blank">SoundCloud</a>
+            </li>
+            <li>
+              <a href="https://open.spotify.com/track/4VBhCFLZlbB3MhlanubNnc?si=add0bb68da6944b7" target="_blank">Spotify</a>
+            </li>
+            <li>
+              <a href="https://music.apple.com/us/album/circus/1569370872?i=1569370873" target="_blank">Apple Music</a>
+            </li>
+            <li>
+              <a href="https://music.youtube.com/watch?v=i7r2BPNkfTw&feature=share" target="_blank">YouTube Music</a>
+            </li> -->
+          </ul>
+
+          <!-- <p>
+            The song &ldquo;Circus&rdquo; was featured in a
+            ONE Show episode
+            on 21st May and has been entered in the 2021
+            <a href="https://www.aisongcontest.com/" target="_blank">AI Song Contest</a>.
+            All entries will be released on 1st June for public listening and voting.
+          </p>
+
+          <form id="theForm" class="color-search" method="post" onsubmit="return validate_email()">
+              <label for="emailAddr">
+                Sign up to be emailed when the song is released:<br>
+                <input id="emailAddr" name="emailAddr" required="required" type="text">
+              </label>
+
+            <button type="submit">Sign up</button>
+            <br><br><br>
+          </form> -->
+
+          <h1 class="title">Team</h1>
+          <br>
+
+          <!-- <iframe width="450" height="300" src="https://www.youtube.com/embed/fh62WBb4ypU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <br> -->
+
+          <p>
+            The team is or has been affiliated with the <a href="https://tomcollinsresearch.net" target="_blank">Music Computing and Psychology Lab</a> in the <a href="https://www.york.ac.uk/music/" target="_blank">Department of Music</a>
+            at
+            University of York, which is one of the best places in the world to
+            study music in all its diverse forms.
+          </p>
+
+          <p>
+            Band members in pseudo-random order:
+          </p>
+          <ul id="members">
+            <li>
+              <a href="https://linktr.ee/g.zone" target="_blank">G-Zone</a> (aka Alex Gonzalez) is a music artist living and working in New York City, and a graduate of Lehigh University, where he majored in English. Like Jemily, G-Zone provided recordings of himself rapping and lyrics from his favourite songs as inputs to our AI algorithms, and wove AI-generated outputs into the final version of &ldquo;Nobody new&rdquo;.
+            </li>
+            <li>
+              <a href="https://jemilyrime.com/" target="_blank">Jemily Rime</a> is a PhD student in the lab, working on AI-driven audio production. Like G-Zone, Jemily provided recordings of herself singing and lyrics from her favourite songs as inputs to our AI algorithms, and wove AI-generated outputs into the final version of &ldquo;Nobody new&rdquo;.
+            </li>
+            <li>
+              <a href="https://twitter.com/markhanslip" target="_blank">Mark Hanslip</a> works on AI for music analysis and generation. He trained several text- and audio-based neural networks for this year's task, the outputs of which you can explore in the interface below.
+            </li>
+            <li>
+              <a href="https://soundcloud.com/orensounds" target="_blank">Jack McNeill</a> is an Associate Lecturer in the Department, with an interest in dance and club music scenes. Jack produced &ldquo;Nobody new&rdquo;, as well as providing instrumental content that fit well with/responded to particular moments in the lyrics, such as "lightning strikes" (0'19").
+            </li>
+            <li>
+              <a href="https://tomcollinsresearch.net" target="_blank">Tom Collins</a>
+              put the team together and developed the interface below for exploring and arranging generated audio into textural content for beats/decorating beats (e.g., obvious at 3'27"-3'50", but used throughout).
+              Tom has a new open access book coming out called &ldquo;Coding music and audio for the web: Empowerment through programming&rdquo;.
+              <a href="https://cma4w.glitch.me" target="_blank">Register your interest here!</a>
+            </li>
+          </ul>
+
+          <!-- <p>
+            Details of how we wrote the song with AI can be found
+            <a href="https://github.com/mstrcyork/ai-song-contest-2021/" target="_blank">here</a>.
+          </p> -->
+
+          <script>
+          function shuffle(o){
+            for (
+              var j, x, i = o.length;
+              i;
+              j = Math.floor(Math.random() * i), x = o[--i], o[i] = o[j], o[j] = x
+            );
+            return o
+          }
+
+          function aleatoric(list){
+            let nodes = list.children
+            let i = 0
+            nodes = Array.prototype.slice.call(nodes)
+
+            let idx = new Array(nodes.length)
+            for (let j = 0; j < nodes.length; j++){
+              idx[j] = j
+            }
+            idx = shuffle(idx)
+
+            while(i < idx.length){
+              list.appendChild(nodes[idx[i]])
+              ++i
+            }
+            return idx
+          }
+
+          aleatoric(document.getElementById("members"))
+          </script>
+
+
+
+          <h1 class="title">2021 entry</h1>
+          <br>
+
+          <p class="big">
+            &ldquo;Circus&rdquo; is a release from human-AI band &ldquo;The elephants and the&rdquo;. (Yes, the band name is also AI-generated!)
+          </p>
+
+          <p>
+            The song was entered in the 2021
+            <a href="https://www.aisongcontest.com/" target="_blank">AI Song Contest</a>.
+            The contest page for the song is
+            <a href="https://www.aisongcontest.com/participants/theelephantsandthe-2021" target="_blank">here</a>. It placed 3rd out of 39 entries on the public vote.
+          </p>
+
+          <p>
+            You are welcome to listen to the song on your platform of choice:
+          </p>
+
+          <ul>
+            <li>
+              <a href="https://www.youtube.com/watch?v=oFnveL70bwI" target="_blank">One-shot music video for the contest live show</a>
+            </li>
+            <li>
+              <a href="https://soundcloud.com/jemilyrime/the-elephants-and-the-circus/s-R2fo9EO5Am7" target="_blank">SoundCloud</a>
+            </li>
+            <li>
+              <a href="https://open.spotify.com/track/4VBhCFLZlbB3MhlanubNnc?si=add0bb68da6944b7" target="_blank">Spotify</a>
+            </li>
+            <li>
+              <a href="https://music.apple.com/us/album/circus/1569370872?i=1569370873" target="_blank">Apple Music</a>
+            </li>
+            <li>
+              <a href="https://music.youtube.com/watch?v=i7r2BPNkfTw&feature=share" target="_blank">YouTube Music</a>
+            </li>
+          </ul>
+
+
+          <div class="texturizer">
+            <h1 class="title">Texturizer</h1>
+            <!-- <p>
+              &ldquo;Circus&rdquo; contains the world's first tonal AI riff and solo generated in the waveform domain. Use the mini interface below to remix the sax material in and around the chorus of &ldquo;Circus&rdquo;.
+            </p> -->
+
+
+            <p>
+              Here are some examples of loops we came up with for &ldquo;Nobody new&rdquo; using the Texturizer interface below. The first one can be heard pretty clearly in the final song at 3'27"-3'50", but both occur earlier in the song too.
+            </p>
+            <audio controls controlsList="nodownload">
+              <source src="https://cdn.glitch.global/f1bfe861-71d3-403e-bfd8-7eff1213786d/clip_1_clean.wav?v=1655353731697" type="audio/mpeg">
+            Your browser does not support the audio element.
+            </audio>
+            <br/>
+            <audio controls controlsList="nodownload">
+              <source src="https://cdn.glitch.global/f1bfe861-71d3-403e-bfd8-7eff1213786d/clip_2_clean.wav?v=1655353738135" type="audio/mpeg">
+            Your browser does not support the audio element.
+            </audio>
+            <br/>
+            <br/>
+            <ul>
+              <li>
+                The top part of the interface consists of a circle for each audio file generated by our neural network. The network was trained on vocal material provided by Alex and Jem. We trained separately for Alex and Jem, and each generated audio file is on the order of 5 sec in duration. They contain nonsense syllables and words, but are audibly Alex and Jem's voices.
+              </li>
+              <li>
+                Clicking on a circle brings up an editor for excerpting a sound file, e.g., changing its volume, fade, pan, starting partway through, etc.
+              </li>
+              <li>
+                The final option allows the excerpt to be paired with a particular MIDI note corresponding to the piano roll in the lower part of the interface. (Playback is toggled with the "p" key.)
+              </li>
+              <li>
+                Typically, a user begins by adding a 2-measure drum beat MIDI file to the piano-roll interface using the uploader, and then they render the beat by pairing MIDI events with excerpts of the generated vocal sounds. That's how we composed the sound files above.
+              </li>
+              <li>
+                This approach is inspired by:
+                <ol>
+                  <li>
+                    Hip-hop being a genre of collage;
+                  </li>
+                  <li>
+                    Similar interfaces using regular (non-AI-generated) sounds, such as <a href="https://labs.loc.gov/work/experiments/citizen-dj/" target="_blank">Citizen DJ</a> and the <a href="https://experiments.withgoogle.com/ai/drum-machine/view/" target="_blank">Infinite Drum Machine</a>.
+                  </li>
+                </ol>
+              </li>
+            </ul>
+            <br/>
+
+
+
+
+            <div id="visWindow" class="vis-window">
+              <div id="visSystemControls" class="vis-system-controls">
+                <!-- <a href="#" id="btnHelp" class="vis-control">
+                    <span class="screen-reader-text">Visualisation help</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                        <g id="a"/><g id="b"/><g id="c"/><g id="d"/><g id="e"/><g id="f"/><g id="g"/><g id="h"/><g id="i"/><g id="j"/><g id="k"><path d="M16,2.67c3.53,0,6.92,1.4,9.42,3.9,2.5,2.5,3.9,5.89,3.9,9.42s-1.4,6.92-3.9,9.42c-2.5,2.5-5.89,3.9-9.42,3.9s-6.92-1.4-9.42-3.9c-2.5-2.5-3.9-5.89-3.9-9.42s1.4-6.92,3.9-9.42c2.5-2.5,5.89-3.9,9.42-3.9m0-2.17C11.89,.5,7.95,2.14,5.04,5.04,2.14,7.95,.5,11.89,.5,16s1.63,8.05,4.54,10.96c2.91,2.91,6.85,4.54,10.96,4.54s8.05-1.63,10.96-4.54c2.91-2.91,4.54-6.85,4.54-10.96s-1.63-8.05-4.54-10.96C24.05,2.14,20.11,.5,16,.5h0Z"/><path d="M16.25,8.25c.55,.06,1.1,.15,1.64,.27,1.65,.47,2.63,1.79,2.76,3.54,.12,1.14-.38,2.27-1.3,2.94-.44,.34-.9,.65-1.35,.99-.65,.43-1.03,1.17-.99,1.95,.01,.28-.07,.55-.23,.77-.16,.22-.39,.39-.66,.47-.28,.11-.59,.12-.88,.03s-.54-.27-.72-.51c-.12-.19-.18-.42-.18-.64-.04-1.42,.62-2.77,1.77-3.61,.5-.38,.97-.79,1.4-1.24,.21-.25,.34-.55,.36-.87,.07-.88-.49-1.44-1.4-1.5-1.1-.07-2.02,.21-2.67,1.18h0c-.13,.23-.34,.41-.58,.52-.24,.11-.51,.15-.77,.1-.93-.15-1.33-.91-.95-1.78,.4-.85,1.08-1.53,1.94-1.92,.88-.43,1.84-.67,2.81-.69h0Z"/><path d="M17.17,22.16c0,.99-.55,1.59-1.53,1.59s-1.63-.57-1.63-1.4c0-1.16,.52-1.73,1.55-1.76,.84-.02,1.71,.49,1.61,1.58h0Z"/></g>
+                    </svg>
+                </a> -->
+                <a href="#" id="btnPlayPause" class="vis-control vis-control--animation-pause-active" title="Play/pause animation">
+                    <span class="screen-reader-text">Play/pause animation</span>
+                    <svg id="visPlayIcon" class="icon-svg icon-svg--play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                        <g id="a"/><g id="b"/><g id="c"/><g id="d"/><g id="e"/><g id="f"/><g id="g"/><g id="h"/><g id="i"/><g id="j"/><g id="k"><g><path d="M16,.47C11.89,.47,7.94,2.1,5.03,5.01,2.12,7.92,.49,11.87,.49,15.98s1.63,8.06,4.54,10.97c2.91,2.91,6.86,4.54,10.97,4.54s8.06-1.63,10.97-4.54c2.91-2.91,4.54-6.86,4.54-10.97,0-2.72-.72-5.4-2.08-7.76-1.36-2.36-3.32-4.32-5.68-5.68-2.36-1.36-5.03-2.08-7.76-2.08h0Zm0,28.32c-3.4,0-6.65-1.35-9.06-3.75-2.4-2.4-3.75-5.66-3.75-9.06s1.35-6.65,3.75-9.06c2.4-2.4,5.66-3.75,9.06-3.75s6.65,1.35,9.06,3.75c2.4,2.4,3.75,5.66,3.75,9.06s-1.35,6.65-3.75,9.06c-2.4,2.4-5.66,3.75-9.06,3.75Z"/><path d="M13.8,23.26c-.4,0-.8-.1-1.17-.3-.76-.42-1.23-1.23-1.23-2.1V11.1c0-.87,.47-1.67,1.23-2.1s1.69-.4,2.43,.06h0l7.88,4.88c.71,.44,1.14,1.2,1.14,2.04,0,.84-.42,1.6-1.14,2.04l-7.88,4.88c-.39,.24-.82,.36-1.26,.36Zm.4-11.44v8.32l6.72-4.16-6.72-4.16Z"/></g></g>
+                    </svg>
+                    <svg id="visPauseIcon" class="icon-svg icon-svg--pause" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                        <g id="a"/><g id="b"/><g id="c"/><g id="d"/><g id="e"/><g id="f"/><g id="g"/><g id="h"/><g id="i"/><g id="j"/><g id="k"><g><path d="M12.8,9.31c-.36,0-.7,.14-.96,.4-.25,.25-.4,.6-.4,.96v10.64c0,.48,.26,.93,.68,1.17,.42,.24,.93,.24,1.35,0s.68-.69,.68-1.17V10.66c0-.36-.14-.7-.4-.96-.25-.25-.6-.4-.96-.4h0Z"/><path d="M19.2,9.31c-.36,0-.7,.14-.96,.4-.25,.25-.4,.6-.4,.96v10.64c0,.48,.26,.93,.68,1.17s.93,.24,1.35,0c.42-.24,.68-.69,.68-1.17V10.66c0-.36-.14-.7-.4-.96-.25-.25-.6-.4-.96-.4h0Z"/><path d="M16,.47C11.89,.47,7.94,2.1,5.03,5.01,2.12,7.92,.49,11.87,.49,15.98s1.63,8.06,4.54,10.97c2.91,2.91,6.86,4.54,10.97,4.54s8.06-1.63,10.97-4.54c2.91-2.91,4.54-6.86,4.54-10.97,0-2.72-.72-5.4-2.08-7.76-1.36-2.36-3.32-4.32-5.68-5.68-2.36-1.36-5.03-2.08-7.76-2.08h0Zm0,28.32c-3.4,0-6.65-1.35-9.06-3.75-2.4-2.4-3.75-5.66-3.75-9.06s1.35-6.65,3.75-9.06c2.4-2.4,5.66-3.75,9.06-3.75s6.65,1.35,9.06,3.75c2.4,2.4,3.75,5.66,3.75,9.06s-1.35,6.65-3.75,9.06c-2.4,2.4-5.66,3.75-9.06,3.75Z"/></g></g>
+                    </svg>
+                </a>
+                <!-- <a href="#" id="btnAnnotate" class="vis-control" title="Edit">
+                    <span class="screen-reader-text">Annotate or delete artists</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                        <g id="a"/><g id="b"/><g id="c"/><g id="d"/><g id="e"/><g id="f"/><g id="g"/><g id="h"/><g id="i"/><g id="j"/><g id="k"><path d="M30.2,1.79c-.95-.94-2.24-1.47-3.58-1.47s-2.63,.53-3.58,1.47L3.5,21.29c-.79,.8-1.34,1.8-1.6,2.89L.35,30.61c-.07,.26-.01,.53,.15,.74,.16,.21,.41,.34,.67,.34h.22l6.43-1.6c1.09-.25,2.09-.81,2.89-1.6L30.2,8.95c.94-.95,1.47-2.24,1.47-3.58s-.53-2.63-1.47-3.58h0ZM9.45,27.24c-.56,.55-1.26,.94-2.03,1.12l-5.05,1.25,1.21-5.05c.18-.77,.57-1.47,1.12-2.03L22.83,4.42l4.75,4.75L9.45,27.24ZM29,7.74l-.17,.17-4.75-4.75,.17-.17h0c.85-.85,2.08-1.18,3.24-.87,1.16,.31,2.06,1.21,2.37,2.37,.31,1.16-.02,2.39-.87,3.24h0Z"/></g>
+                    </svg>
+                </a> -->
+                <!-- <a href="#" id="btnSettings" class="vis-control">
+                    <span class="screen-reader-text">Settings</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                        <g id="a"/><g id="b"/><g id="c"/><g id="d"/><g id="e"/><g id="f"><path d="M13.24,23.04c2.19,.86,4.66,.65,6.67-.57,2.02-1.22,3.35-3.3,3.61-5.64,.26-2.34-.59-4.67-2.29-6.29-1.7-1.63-4.06-2.37-6.39-2.01-2.33,.36-4.35,1.78-5.48,3.85-1.13,2.07-1.23,4.54-.28,6.69,.8,1.82,2.29,3.25,4.15,3.98h0Zm-2.32-9.01c.61-1.58,1.92-2.8,3.54-3.28,1.63-.48,3.38-.18,4.76,.82,1.37,1,2.2,2.58,2.25,4.27s-.71,3.32-2.03,4.38c-1.32,1.07-3.06,1.46-4.71,1.06-1.65-.4-3.02-1.54-3.7-3.1-.59-1.31-.62-2.81-.11-4.15h0Z"/><path d="M4.92,7.67h-1.83c-.22,0-.43,.05-.62,.17-.18,.12-.32,.29-.4,.5l-1.55,3.98c-.08,.2-.1,.43-.05,.64,.05,.21,.17,.41,.33,.55l1.37,1.2h0c-.11,1.09-.08,2.19,.07,3.27l-1.3,1.23c-.16,.15-.27,.34-.31,.56-.04,.21-.02,.44,.07,.64l1.72,3.94c.09,.2,.24,.37,.43,.49,.19,.11,.41,.17,.63,.15l1.83-.14h0c.69,.84,1.48,1.6,2.36,2.25v1.83c0,.22,.05,.43,.17,.62,.12,.18,.29,.32,.5,.4l3.98,1.55,.39,.07c.31,0,.6-.12,.81-.35l1.2-1.37h0c1.09,.11,2.19,.08,3.27-.07l1.27,1.34h0c.15,.16,.34,.27,.56,.31,.21,.04,.44,.02,.64-.07l3.94-1.72h0c.2-.09,.37-.24,.49-.43,.11-.19,.16-.41,.15-.63l-.14-1.83c.84-.69,1.6-1.48,2.25-2.36h1.83c.22,0,.43-.05,.62-.17,.18-.12,.32-.29,.4-.5l1.51-4.01c.08-.2,.1-.43,.05-.64-.05-.21-.17-.41-.33-.55l-1.37-1.2h0c.11-1.09,.08-2.19-.07-3.27l1.34-1.27h0c.16-.15,.27-.34,.31-.56,.04-.21,.02-.44-.07-.64l-1.79-3.9c-.09-.2-.24-.37-.43-.49-.19-.11-.41-.17-.63-.15l-1.83,.14h0c-.69-.84-1.48-1.6-2.36-2.25v-1.83c0-.22-.05-.43-.17-.62-.12-.18-.29-.32-.5-.4l-3.94-1.55c-.2-.08-.43-.1-.64-.05-.21,.05-.41,.17-.55,.33l-1.2,1.37h0c-1.09-.11-2.19-.08-3.27,.07l-1.23-1.3c-.15-.16-.34-.27-.56-.31-.21-.04-.44-.02-.64,.07l-3.94,1.76c-.2,.09-.37,.24-.49,.43-.11,.19-.17,.41-.15,.63l.14,1.83h0c-.84,.68-1.6,1.46-2.25,2.32h0Zm1.41,1.65c.7-1.04,1.57-1.95,2.57-2.71,.28-.21,.43-.53,.42-.88l-.11-1.65,2.57-1.13,1.13,1.2h0c.24,.26,.6,.38,.95,.32,1.23-.22,2.49-.25,3.73-.07,.36,.05,.71-.08,.95-.35l1.09-1.23,2.64,1.02v1.65c0,.35,.17,.68,.46,.88,1.04,.71,1.95,1.57,2.71,2.57,.21,.25,.52,.4,.84,.39l1.65-.11,1.13,2.57-1.2,1.13h0c-.26,.24-.38,.6-.32,.95,.22,1.23,.25,2.49,.07,3.73-.05,.36,.08,.71,.35,.95l1.23,1.09-1.02,2.64h-1.58c-.35,0-.68,.17-.88,.46-.7,1.04-1.57,1.95-2.57,2.71-.28,.19-.45,.51-.46,.84l.11,1.65-2.57,1.13-1.13-1.2h0c-.24-.26-.6-.38-.95-.32-1.23,.22-2.49,.25-3.73,.07-.36-.05-.71,.08-.95,.35l-1.09,1.23-2.64-1.02v-1.58c0-.35-.17-.68-.46-.88-1.04-.7-1.95-1.57-2.71-2.57-.19-.28-.51-.45-.84-.46l-1.65,.11-1.13-2.57,1.2-1.13h0c.26-.24,.38-.6,.32-.95-.22-1.23-.25-2.49-.07-3.73,.05-.36-.08-.71-.35-.95l-1.23-1.09,1.02-2.64h1.65c.33,0,.64-.13,.84-.39v-.04Z"/></g><g id="g"/><g id="h"/><g id="i"/><g id="j"/><g id="k"/>
+                    </svg>
+                </a> -->
+                <a href="#" id="btnShare" class="vis-control">
+                    <span class="screen-reader-text">Share</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                        <g id="a"/><g id="b"/><g id="c"/><g id="d"/><g id="e"/><g id="f"/><g id="g"/><g id="h"/><g id="i"/><g id="j"/><g id="k"><path d="M9.36,7.06c-.23,.17-.37,.43-.39,.71-.02,.28,.08,.56,.28,.76,.2,.2,.48,.3,.76,.28s.54-.16,.71-.39l4.29-4.29V22.78c0,.35,.19,.67,.49,.85,.3,.17,.68,.17,.98,0,.3-.17,.49-.5,.49-.85V4.14l4.3,4.3c.17,.23,.43,.37,.71,.39s.56-.08,.76-.28c.2-.2,.3-.48,.28-.76-.02-.28-.16-.54-.39-.71L16.68,1.11c-.18-.18-.43-.28-.68-.28s-.5,.1-.68,.28l-5.95,5.95Z"/><path d="M26.29,14.65h-5.41c-.75,0-1.35,.6-1.35,1.35h0c0,.75,.6,1.35,1.35,1.35h4.06v11.13H7.12v-11.13h4.03c.75,0,1.35-.6,1.35-1.35h0c0-.75-.6-1.35-1.35-1.35H5.77c-.75,0-1.35,.6-1.35,1.35v13.83c0,.75,.6,1.35,1.35,1.35H26.29c.75,0,1.35-.6,1.35-1.35v-13.83c0-.75-.6-1.35-1.35-1.35Z"/></g>
+                    </svg>
+                </a>
+              </div>
+              <div id="vis"></div>
+              <!-- <div id="visNavControls" class="vis-nav-controls-container">
+                <a href="#" class="vis-control vis-control--zoomIn" id="btnZoomIn" title="Zoom in">
+                    <span class="screen-reader-text">Zoom in</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="reset"><path d="M26.38,14.5h-9v-9a1.5,1.5,0,1,0-3,0v9h-9a1.5,1.5,0,1,0,0,3h9v9a1.5,1.5,0,1,0,3,0v-9h9a1.5,1.5,0,0,0,0-3Z"/></g></svg>
+                </a>
+                <a href="#" class="vis-control vis-control--zoomOut" id="btnZoomOut" title="Zoom out">
+                    <span class="screen-reader-text">Zoom out</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="Arrow_up" data-name="Arrow up"><path d="M17.38,17.5h9a1.5,1.5,0,0,0,0-3h-21a1.5,1.5,0,1,0,0,3h12Z"/></g></svg>
+                </a>
+                <a href="#" class="vis-control vis-control--panUp" id="btnPanUp" title="Move up">
+                    <span class="screen-reader-text">Move camera up</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="Arrow_up" data-name="Arrow up"><path d="M4.56,11.09a1.32,1.32,0,0,0-.53,1,1.34,1.34,0,0,0,1.43,1.43,1.34,1.34,0,0,0,1-.53l8.12-8.12V30.35a1.34,1.34,0,0,0,.67,1.16,1.37,1.37,0,0,0,1.33,0,1.34,1.34,0,0,0,.67-1.16V4.84L25.34,13a1.32,1.32,0,0,0,1,.53,1.34,1.34,0,0,0,1.43-1.43,1.32,1.32,0,0,0-.53-1L16.82.7a1.32,1.32,0,0,0-.94-.38A1.3,1.3,0,0,0,15,.7Z"/></g></svg>
+                </a>
+                <a href="#" class="vis-control vis-control--panLeft" id="btnPanLeft" title="Move left">
+                    <span class="screen-reader-text">Move camera left</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="Arrow_up" data-name="Arrow up"><path d="M11,27.32a1.35,1.35,0,0,0,1,.54,1.34,1.34,0,0,0,1.43-1.43,1.35,1.35,0,0,0-.54-1L4.73,17.34h25.5a1.34,1.34,0,0,0,0-2.68H4.73l8.11-8.11a1.35,1.35,0,0,0,.54-1A1.34,1.34,0,0,0,12,4.14a1.35,1.35,0,0,0-1,.54L.58,15.06a1.35,1.35,0,0,0,0,1.88Z"/></g></svg>
+                </a>
+                <a href="#" class="vis-control vis-control--panRight" id="btnPanRight" title="Move right">
+                    <span class="screen-reader-text">Move camera right</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="Arrow_up" data-name="Arrow up"><path d="M20.8,4.68a1.35,1.35,0,0,0-1-.54,1.34,1.34,0,0,0-1.43,1.43,1.35,1.35,0,0,0,.54,1L27,14.66H1.54a1.34,1.34,0,0,0,0,2.68H27l-8.11,8.11a1.35,1.35,0,0,0-.54,1,1.34,1.34,0,0,0,1.43,1.43,1.35,1.35,0,0,0,1-.54L31.19,16.94a1.35,1.35,0,0,0,0-1.88Z"/></g></svg>
+                </a>
+                <a href="#" class="vis-control vis-control--panDown" id="btnPanDown" title="Move down">
+                    <span class="screen-reader-text">Move camera down</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="Arrow_up" data-name="Arrow up"><path d="M27.21,20.91a1.32,1.32,0,0,0,.53-1,1.34,1.34,0,0,0-1.43-1.43,1.32,1.32,0,0,0-1,.53l-8.12,8.12V1.65A1.34,1.34,0,0,0,16.55.49a1.37,1.37,0,0,0-1.33,0,1.34,1.34,0,0,0-.67,1.16V27.16L6.43,19a1.34,1.34,0,0,0-1-.53A1.34,1.34,0,0,0,4,19.94a1.32,1.32,0,0,0,.53,1L15,31.3a1.3,1.3,0,0,0,.93.38,1.32,1.32,0,0,0,.94-.38Z"/></g></svg>
+                </a>
+                <a href="#" class="vis-control vis-control--rotClockwise" id="btnRotateClockwise" title="Rotate clockwise">
+                    <span class="screen-reader-text">Rotate camera clockwise</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="rotate-anticlockwise"><path d="M11,12.4a12.44,12.44,0,0,1,6.43-5.91L13.69,5a1.28,1.28,0,0,1,.92-2.38l6.67,2.58a1.39,1.39,0,0,1,.73.7,1.31,1.31,0,0,1,0,1l-2.58,6.67a1.29,1.29,0,0,1-1.19.81,1.25,1.25,0,0,1-.46-.09,1.27,1.27,0,0,1-.73-1.64L18.58,8.8A10,10,0,0,0,17.65,27a1.28,1.28,0,0,1,.55,1.72,1.26,1.26,0,0,1-1.13.69,1.18,1.18,0,0,1-.58-.14A12.54,12.54,0,0,1,11,12.4Z"/></g></svg>
+                </a>
+                <a href="#" class="vis-control vis-control--rotAntiClockwise" id="btnRotateAntiClockwise" title="Rotate anti-clockwise">
+                    <span class="screen-reader-text">Rotate camera anti-clockwise</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="rotate-clockwise"><path d="M20.85,12.4a12.5,12.5,0,0,0-6.44-5.91L18.2,5a1.28,1.28,0,0,0-.92-2.38L10.61,5.23a1.32,1.32,0,0,0-.75,1.71l2.58,6.67a1.26,1.26,0,0,0,1.18.81,1.22,1.22,0,0,0,.46-.09,1.26,1.26,0,0,0,.73-1.64L13.31,8.8A10,10,0,0,1,14.23,27a1.28,1.28,0,0,0,.59,2.41,1.24,1.24,0,0,0,.58-.14A12.56,12.56,0,0,0,20.85,12.4Z"/></g></svg>
+                </a>
+                <a href="#" class="vis-control vis-control--reset" id="btnResetCamera" title="Reset view">
+                    <span class="screen-reader-text">Reset camera</span>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><g id="reset"><path d="M27,14.33A11.18,11.18,0,0,0,15.09,4.86l2.43-2.67A1.13,1.13,0,1,0,15.85.66l-4.29,4.7A1.18,1.18,0,0,0,11.63,7l4.71,4.29a1.15,1.15,0,0,0,.76.29,1.13,1.13,0,0,0,.76-2l-2.74-2.5a8.92,8.92,0,0,1,9.61,7.54,8.82,8.82,0,0,1-1.64,6.61,1.13,1.13,0,1,0,1.83,1.34A11.06,11.06,0,0,0,27,14.33Z"/><path d="M21.13,24.45,16,20.72a1.13,1.13,0,1,0-1.33,1.83l3,2.18a9.15,9.15,0,0,1-1.79.19,8.92,8.92,0,0,1-8.6-6.59,8.83,8.83,0,0,1,.88-6.76,1.14,1.14,0,1,0-2-1.13,11,11,0,0,0-1.1,8.47,11.19,11.19,0,0,0,10.79,8.27,10.54,10.54,0,0,0,2.08-.2l-2.11,2.93a1.12,1.12,0,0,0,.25,1.58,1.09,1.09,0,0,0,.66.22,1.12,1.12,0,0,0,.92-.47l3.73-5.16A1.17,1.17,0,0,0,21.13,24.45Z"/></g></svg>
+                </a>
+              </div> -->
+            </div>
+            <br/><br/>
+
+            <div id="seq">
+            </div>
+
+
+            <br/>
+            <p>
+              Drag and drop MIDI files to upload:
+            </p>
+            <div id="uploadDropZone">
+              <input type="file" name="filefield" multiple="multiple"/>
+            </div>
+            <br/>
+
+            <div class="container">
+              <!-- <input id="genMidi" type="button" onclick="generate_mnns()" value="Generate MIDI notes" disabled/> -->
+              <!-- <input id="playBtn" type="button" onclick="myClient.playback()" value="Play"/> -->
+            </div>
+
+            <p>
+              Texturizer interface developed by Tom Collins in his capacity for
+              <a href="https://musicintelligence.glitch.me/" target="_blank">Music Artificial Intelligence Algorithms, Inc.</a>
+            </p>
+
+
+
+
+
+
+
+            <!-- <br><br>
+            <p>
+              We've noticed, but haven't fixed, a bug on tablet that causes the interface not to appear. Here's an old-fashioned, immutable audio clip in case the mini interface didn't show up for you:
+            </p>
+            <audio controls controlsList="nodownload">
+              <source src="https://cdn.glitch.com/156ebd54-f9be-4860-bcf3-2ab4a18f0686%2Fcircus_chorus_clip.mp3?v=1621592571835" type="audio/mpeg">
+            Your browser does not support the audio element.
+            </audio> -->
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div>
+        Copyright 2022, G-Zone feat. Rebel Algorithms
+        <br>
+      </div>
+    </footer>
+  </body>
+</html>
